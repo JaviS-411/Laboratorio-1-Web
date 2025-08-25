@@ -1,0 +1,2 @@
+Respuesta pregunta 7: Las etiquetas sirven para proporcionar informacion adicional sobre la pagina web, esta informacion no se le muestra al usuario.
+Respuesta pregunta 9: El atributo src de la etiqueta img indica la ruta de la imagen que se va a mostrar. Si la imagen está en la misma carpeta que la página web, basta con poner el nombre del archivo. Si está en una carpeta superior, se debe usar ../ para subir de nivel en la ruta. Si la ruta es incorrecta, la imagen no se mostrará.
